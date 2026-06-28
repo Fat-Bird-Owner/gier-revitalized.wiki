@@ -8,6 +8,8 @@
 
 **Internal Name:** `gr-hydro-drill`
 
+**Requirements:** `[Lead: 10, Copper: 20]`
+
 **Description:** 
 
 Drills the ground for any possible extract.
