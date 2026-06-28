@@ -23,4 +23,4 @@ Drills the ground for any possible extract.
 Reliability cheap to construct, is required for the early game
 Could also be boosted using `water` for extra mining speed (for whatever reason)
 
-`Trivia:` The first block in mod
+`Trivia:` Is the first block in mod
