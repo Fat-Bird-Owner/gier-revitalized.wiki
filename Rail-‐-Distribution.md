@@ -8,9 +8,9 @@
 
 **Internal Name:** `gr-rail`
 
-**Requirements:** 
+**Requirements:** [Lead: 1]
 
-**Description:** [Lead: 1]
+**Description:**
 
 Transports items in stacks, Outputs like a router.
 
