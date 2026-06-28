@@ -8,7 +8,7 @@
 
 **Internal Name:** `gr-rail`
 
-**Requirements:** [Lead: 1]
+**Requirements:** `[Lead: 1]`
 
 **Description:**
 
