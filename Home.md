@@ -1,6 +1,6 @@
 # Distribution
 
-**- [Rail](https://github.com/Fat-Bird-Owner/gier-revitalized/wiki/Rail)**
+**- [Rail](https://github.com/Fat-Bird-Owner/gier-revitalized/wiki/Rail-%E2%80%90-Distribution)**
 
 # Production
 
